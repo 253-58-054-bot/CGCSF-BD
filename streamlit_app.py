@@ -219,8 +219,8 @@ st.sidebar.caption(f"Showing **{len(d)}** firm-years from **{d['firm_code'].nuni
 # ---------------------------------------------------------------------------
 st.title("Corporate Governance, Capital Structure, and Firm Performance in Bangladesh")
 st.markdown(
-    "**Research question:** Do corporate governance and capital structure explain firm performance "
-    "on the Dhaka Stock Exchange (DSE)?  \n"
+    "**Research question:** Do ownership concentration and leverage explain differences in profitability (ROA) "
+    "and market value (Tobin's Q) between MNC and local firms listed on the Dhaka Stock Exchange (DSE), 2021–2025?  \n"
     "**Sample:** 11 DSE-listed firms (6 multinationals and 5 local manufacturers), 2021–2025, "
     "50 firm-year observations.  \n"
     "**How to use:** choose an ownership type, industries, firms and years in the sidebar. "
@@ -477,7 +477,7 @@ with tab["Capital structure"]:
 # Tab 4: Ownership
 # ---------------------------------------------------------------------------
 with tab["Ownership"]:
-    st.markdown("<div class='rq-line'>RQ1: Does ownership structure relate to firm value?</div>",
+    st.markdown("<div class='rq-line'>RQ2: Is ownership concentration associated with firm value?</div>",
                 unsafe_allow_html=True)
 
     own_cols = {"sponsor_director_pct_2026": "Sponsor/director", "institute_pct_2026": "Institutions",
